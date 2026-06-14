@@ -1,0 +1,26 @@
+{
+  "name": "discord-poke",
+  "version": "1.0.0",
+  "description": "MCP server for Discord integration with Poke — read/send messages, manage servers, and interact with Discord via natural language.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@discordjs/rest": "latest",
+    "@discordjs/ws": "^2.0.4",
+    "@modelcontextprotocol/sdk": "latest",
+    "discord-api-types": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}

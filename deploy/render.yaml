@@ -1,0 +1,19 @@
+# ── Render Blueprint ─────────────────────────────────────────────
+# One-click deploy from GitHub:
+#   https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: discord-poke
+    env: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: PORT
+        value: "3000"
+      - key: PUBLIC_URL
+        sync: false
+      - key: NODE_ENV
+        value: production

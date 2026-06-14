@@ -1,0 +1,17 @@
+# ── ngrok tunnel config ──────────────────────────────────────────
+# Usage:
+#   1. Install ngrok: brew install ngrok
+#   2. (Optional) set a static domain in your ngrok dashboard
+#   3. Run: ngrok http --config=deploy/ngrok.yml 3000
+#
+#   4. Your Poke MCP Server URL will be:
+#      https://<your-subdomain>.ngrok-free.app/sse
+
+version: 2
+
+tunnels:
+  discord-poke:
+    proto: http
+    addr: 3000
+    # Uncomment and replace with your ngrok static domain:
+    # domain: your-domain.ngrok-free.app

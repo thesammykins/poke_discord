@@ -1,0 +1,15 @@
+services:
+  discord-poke:
+    # Pull from GitHub Container Registry (recommended)
+    image: ghcr.io/thesammykins/poke_discord:main
+    # Or build locally:
+    # build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - DISCORD_TOKEN=${DISCORD_TOKEN}
+      - POKE_BRIDGE_OWNER_ID=${POKE_BRIDGE_OWNER_ID:-}
+      - POKE_API_KEY=${POKE_API_KEY:-}
+      - PORT=3000
+      - PUBLIC_URL=${PUBLIC_URL:-}
+    restart: unless-stopped
